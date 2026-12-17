@@ -73,3 +73,21 @@ llm = ChatGroq(
     temperature=0,
     api_key=api_key
 )
+
+#CREATE PROMPT TEMPLATE
+prompt = ChatPromptTemplate.from_template(
+    """
+    Answer the question using only the given context.
+
+    If the answer is not available in the context,
+    say: I don't know based on the provided document.
+
+    Context:
+    {context}
+
+    Question:
+    {input}
+
+    Answer:
+    """
+)
