@@ -105,3 +105,36 @@ rag_chain = create_retrieval_chain(
     retriever,
     question_answer_chain
 )
+
+#ASK QUESTIONS
+print("\n================================")
+print("       PDF AI CHATBOT")
+print("================================")
+
+print("Ask questions about your PDF.")
+print("Type 'exit' to stop the chatbot.")
+
+
+while True:
+
+    question = input("\nYou: ")
+
+    if question.lower() == "exit":
+        print("Chatbot stopped. Goodbye!")
+        break
+
+    if not question.strip():
+        print("Please enter a question.")
+        continue
+
+    try:
+
+        response = rag_chain.invoke({
+            "input": question
+        })
+
+        print("\nAI Answer:")
+        print(response["answer"])
+
+    except Exception as e:
+        print("Error:", e)
