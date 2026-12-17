@@ -45,3 +45,10 @@ text_splitter = RecursiveCharacterTextSplitter(
 chunks = text_splitter.split_documents(documents)
 
 print("Total chunks created:", len(chunks))
+
+#CREATE EMBEDDINGS
+
+embeddings = HuggingFaceEmbeddings(
+    model_name="sentence-transformers/all-MiniLM-L6-v2"
+)
+print("Embeddings created successfully!")
