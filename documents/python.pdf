@@ -1,0 +1,199 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1523 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Loading the PDF) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (Where does the chatbot get its information?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (PyPDFLoader reads documents/python.pdf. Its load\(\) method returns a list) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (of documents, one per PDF page by default. Each document carries the) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (page text and metadata, including the original page index.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (loader = PyPDFLoader\(pdf_path\)) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (documents = loader.load\(\)) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (What happens at startup?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (load_dotenv\(\) loads environment settings. The program reads GROQ_API_KEY) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (and raises ValueError if the key is missing or empty. It then checks the) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (PDF path. A missing file raises FileNotFoundError. An empty file can) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 234 Td (pass the path check but cannot supply a valid PDF.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (01  /  06) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1487 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Splitting text) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (How large is each chunk?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (RecursiveCharacterTextSplitter uses a chunk size of 500 characters and a) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (target overlap of 50 characters. It tries to split on natural boundaries) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (such as paragraphs and lines. Actual chunk lengths and overlap can vary.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (chunk_size = 500) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (chunk_overlap = 50) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (Why keep some text twice?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (Overlap can preserve a connection across a split. For example, if a) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (sentence names a model and the next sentence describes its job,) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (repeating nearby text can keep both ideas together. The splitter works) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 234 Td (on each page separately and preserves its page metadata.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (02  /  06) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1641 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Embeddings and FAISS) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (How does the chatbot search by meaning?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (HuggingFaceEmbeddings uses sentence-transformers/all-MiniLM-L6-v2 to) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (turn text into numerical vectors. Similar meanings can produce nearby) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (vectors even when the wording differs. For example, a question about) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 520 Td (dividing text may match a paragraph about splitting documents.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (vectorstore = FAISS.from_documents\() Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (    chunks, embeddings) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 409 Td (\)) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (Where are the vectors stored?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (FAISS.from_documents embeds the chunks and builds a local, in-memory) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (search index. This project needs no separate database server. The script) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (does not save the index to disk, so it rebuilds the index each time it) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 234 Td (starts.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (03  /  06) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1450 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Retrieving evidence) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (What does k = 3 mean?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (The retriever asks FAISS for up to three matching chunks per question.) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (It embeds the question using the same embedding model used for the PDF.) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (FAISS then searches for nearby document vectors.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (retriever = vectorstore.as_retriever\() Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (    search_kwargs={"k": 3}) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 409 Td (\)) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (Does every match answer the question?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (No. The search returns the closest available matches, even when the PDF) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (lacks an answer. Several chunks can come from the same page. Three) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (retrieved chunks might therefore produce only two distinct source pages.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (04  /  06) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 1821 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Generating an answer) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (Which model writes the response?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (ChatGroq is configured to request llama-3.3-70b-versatile with) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (temperature set to 0 to reduce variation. The Groq API key authenticates) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (the request. The question and retrieved text are sent to Groq for answer) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 520 Td (generation.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (question_answer_chain = create_stuff_documents_chain\() Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (    llm, prompt) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 409 Td (\)) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (What if the PDF lacks the answer?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (ChatPromptTemplate places the retrieved passages in {context} and the) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (question in {input}. The document chain combines the passages into one) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (prompt. The prompt instructs the model to use only that context and, if) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 234 Td (evidence is missing, reply with the sentence below. This is guidance,) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 214 Td (not a guarantee.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 13 Tf 48 112 Td (I don't know based on the provided document.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (05  /  06) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 1708 >>
+stream
+0.01 0.39 0.37 rg 48 729 516 3 re f
+BT 0.01 0.39 0.37 rg /F2 11 Tf 48 748 Td (PYTHON   /   PDF CHATBOT                                      PROJECT GUIDE) Tj ET
+BT 0.06 0.15 0.25 rg /F2 32 Tf 48 668 Td (Chat and source pages) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 614 Td (What happens when I ask a question?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 580 Td (create_retrieval_chain connects the retriever to the question-answering) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 560 Td (chain. Calling invoke runs the search and passes the retrieved documents) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 540 Td (to the answer chain. The chatbot prints the answer and reads the source) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 520 Td (metadata from the returned context.) Tj ET
+0.06 0.15 0.25 rg 48 382 516 94 re f
+BT 1 1 1 rg /F3 12 Tf 66 449 Td (response = rag_chain.invoke\({"input": question}\)) Tj ET
+BT 1 1 1 rg /F3 12 Tf 66 429 Td (print\(response["answer"]\)) Tj ET
+BT 0.01 0.39 0.37 rg /F2 18 Tf 48 329 Td (How are source pages calculated?) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 294 Td (PDF page indexes start at zero. The script adds one to each index,) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 274 Td (removes duplicates with a set, and sorts the result. For example,) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 254 Td (indexes 3, 1 and 3 display as [2, 4]. These pages show what was) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 234 Td (retrieved. A blank question prompts another attempt. Type exit to stop) Tj ET
+BT 0.06 0.15 0.25 rg /F1 13 Tf 48 214 Td (the chatbot.) Tj ET
+BT 0.01 0.39 0.37 rg /F2 10 Tf 48 49 Td (PRACTICE RAG     /     main.py) Tj ET
+BT 0.06 0.15 0.25 rg /F2 11 Tf 498 49 Td (06  /  06) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000149 00000 n 
+0000000219 00000 n 
+0000000294 00000 n 
+0000000362 00000 n 
+0000000508 00000 n 
+0000002082 00000 n 
+0000002228 00000 n 
+0000003766 00000 n 
+0000003914 00000 n 
+0000005607 00000 n 
+0000005755 00000 n 
+0000007257 00000 n 
+0000007405 00000 n 
+0000009278 00000 n 
+0000009426 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+11186
+%%EOF
