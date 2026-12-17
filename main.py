@@ -35,3 +35,13 @@ loader = PyPDFLoader(pdf_path)
 documents = loader.load()
 
 print("PDF loaded successfully!")
+
+#SPLIT DOCUMENT INTO CHUNKS
+
+text_splitter = RecursiveCharacterTextSplitter(
+    chunk_size = 500,
+    chunk_overlap = 50
+)
+chunks = text_splitter.split_documents(documents)
+
+print("Total chunks created:", len(chunks))
