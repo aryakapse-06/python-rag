@@ -136,5 +136,17 @@ while True:
         print("\nAI Answer:")
         print(response["answer"])
 
+        print("\nSource Pages:")
+
+        pages = set()
+
+        for doc in response["context"]:
+            page = doc.metadata.get("page")
+
+            if page is not None:
+                pages.add(page + 1)
+
+        print(sorted(pages))
+
     except Exception as e:
         print("Error:", e)
