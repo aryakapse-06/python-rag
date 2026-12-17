@@ -62,3 +62,14 @@ vectorstore = FAISS.from_documents(
 )
 print("Vectors stored in FAISS successfully!")
 
+#CREATE RETRIEVER
+retriever = vectorstore.as_retriever(
+    search_kwargs={"k": 3}
+)
+
+#CONNECT GROQ LLM
+llm = ChatGroq(
+    model="llama-3.3-70b-versatile",
+    temperature=0,
+    api_key=api_key
+)
